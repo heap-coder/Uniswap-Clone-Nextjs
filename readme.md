@@ -2,11 +2,9 @@
 
 ### _Uniswap Clone built using Next.js, TailwindCss, Solidity and Sanity hope you like it. Tweak it and use it !!_
 
-### Learned from : Clever Programmer :link: https://youtu.be/xXxjRzdYIss
-
 ## Run Locally
 
-- Run this command `git clone https://github.com/developer-junaid/Uniswap-Clone-Nextjs.git`
+- Run this command `git clone https://github.com/DarkMage108/Uniswap-Clone-Nextjs.git`
 - You are now in the dev environment and you can play around
 
 ## Tech Stack
